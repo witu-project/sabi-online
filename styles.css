@@ -1,0 +1,30 @@
+.lat-prod {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.lat-prod img {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.lat-item {
+  width: 300px;
+  background-color: aliceblue;
+  border-radius: 10px;
+}
+
+.lat-desc {
+  padding: 10px;
+}
+
+.lat-desc span {
+  border-color: black;
+  border-width: 1px;
+  border-style: solid;
+  padding: 6px;
+}

@@ -2,22 +2,58 @@
 <html>
   <head>
     <title>Sabi Online Store</title>
+    <style>
+      .hero-section {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 10px;
+        justify-content: center;
+      }
+
+      .hero-img img {
+        width: 500px;
+        height: 500px;
+        object-fit: cover;
+        border-color: grey;
+        border-style: solid;
+        border-width: 1px;
+        border-radius: 15px;
+      }
+
+      .hero-text {
+        width: 500px;
+      }
+    </style>
+
+    <link rel="stylesheet" href="./styles.css" />
   </head>
 
-  <body>
-    <header>
+  <body style="font-family: sans-serif">
+    <!--HEADER-->
+    <header style="display: flex; gap: 20px">
       <p>Call: 0778000000</p>
       <p>WhatsApp: 0777888000</p>
       <p>Email: witu@witu.org</p>
     </header>
 
-    <nav>
+    <!-- NAVIGATTION BAR -->
+    <nav
+      style="
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: chocolate;
+        padding: 20px;
+        color: white;
+      "
+    >
       <div>
-        <img src="./sabilogo.png" alt="Sabi Logo" />
+        <img src="./sabilogo.png" alt="Sabi Logo" style="width: 200px" />
       </div>
 
       <div>
-        <ul>
+        <ul style="display: flex; gap: 20px; list-style: none; font-size: 18px">
           <li>Home</li>
           <li>About Us</li>
           <li>Products</li>
@@ -30,12 +66,13 @@
       </div>
     </nav>
 
-    <section>
-      <div>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-img">
         <img src="./sabidress.webp" alt="Custom Tailored Dress" />
       </div>
 
-      <div>
+      <div class="hero-text">
         <h2>Sabi Online Store</h2>
 
         <p>
@@ -45,6 +82,88 @@
         </p>
 
         <button>Get Started</button>
+      </div>
+    </section>
+
+    <!--LATEST PRODUCTS-->
+    <section class="lat-prod">
+      <!-- Product one -->
+      <div class="lat-item">
+        <div>
+          <img src="./prod1.jpg" alt="Product one" />
+        </div>
+
+        <div class="lat-desc">
+          <h4>White cotton Party dress</h4>
+          <p>
+            One of the luxurious dresses around town it was one of the dresses
+            the first lady of uganda used to wear.
+          </p>
+          <p>
+            <span>$5000</span>
+            <span>Buy Now</span>
+          </p>
+        </div>
+      </div>
+      <!-- Product two -->
+      <div class="lat-item">
+        <div>
+          <img src="./prod2.webp" alt="Product two" />
+        </div>
+
+        <div class="lat-desc">
+          <h4>Polo Golf Tshirt</h4>
+          <p>
+            This is one of the luxurious tshirt that the president of USA wears
+            going for the Golf games
+          </p>
+
+          <p>
+            <span>$400</span>
+            <span>Buy Now</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Product Three -->
+      <div class="lat-item">
+        <div>
+          <img src="./prod3.jpg" alt="Product Three" />
+        </div>
+
+        <div class="lat-desc">
+          <h4>Adidas Sneaker Shoe</h4>
+
+          <p>
+            This is the shoes that the legend Baloteli used to score most of his
+            legendary goals.
+          </p>
+
+          <p>
+            <span>$700</span>
+            <span>Buy Now</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Product Four -->
+      <div class="lat-item">
+        <div>
+          <img src="./prod2.webp" alt="Product two" />
+        </div>
+
+        <div class="lat-desc">
+          <h4>Polo Golf Tshirt</h4>
+          <p>
+            This is one of the luxurious tshirt that the president of USA wears
+            going for the Golf games
+          </p>
+
+          <p>
+            <span>$400</span>
+            <span>Buy Now</span>
+          </p>
+        </div>
       </div>
     </section>
   </body>
